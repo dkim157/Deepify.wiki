@@ -1,5 +1,5 @@
-[Use Case Diagram](https://app.diagrams.net/#G1ITu8aOpzhAD4k9c5HGEI3JsxFKgOO-yU)
+[Use Case Diagram](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1ITu8aOpzhAD4k9c5HGEI3JsxFKgOO-yU)
 
-[Class Diagram](https://app.diagrams.net/#G1ZQ1MLfTZolEGrtoNiPhTvIhJROqUVhC3)
+[Class Diagram](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1ZQ1MLfTZolEGrtoNiPhTvIhJROqUVhC3)
 
 Last edited: November 30, 2021
